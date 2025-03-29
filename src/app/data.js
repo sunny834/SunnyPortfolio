@@ -23,6 +23,8 @@ export const projectsData = [
     description: "A cozy kitchen game",
     date: "2025-01-15",
     demoLink: "https://sunny-kumar.itch.io/burger-king",
+    mediaType: "video",
+    media: "/projects/Kitchen.mp4",
   },
   
   {
@@ -31,6 +33,8 @@ export const projectsData = [
     description: "A endless penguine runner",
     date: "2025-02-20",
     demoLink: "https://github.com/sunny834/Penguins-of-Madagascar",
+    mediaType: "video",
+    media: "/projects/PenguineRunner.mp4",
   },
   {
     id: 3,
@@ -38,6 +42,8 @@ export const projectsData = [
     description: "Space shooting game",
     date: "2023-09-10",
     demoLink: "https://whimsical-faloodeh-2ed72e.netlify.app/",
+    mediaType: "video",
+    media:"/projects/RocketBoost.mp4",
   },
   {
     id: 4,
