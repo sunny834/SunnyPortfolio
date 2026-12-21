@@ -2,6 +2,14 @@ import React from "react";
 import ItemLayout from "./ItemLayout";
 import Link from "next/link";
 
+const experience = [
+  { company: "Source Prime Technologies", role: "Full Stack Developer", dates: "May 2026 – Present" },
+  { company: "Arya XR", role: "Lead XR Engineer & Solutions Architect", dates: "Dec 2025 – Apr 2026" },
+  { company: "InfiVR", role: "XR Software Developer", dates: "May 2025 – Nov 2025" },
+  { company: "Freelance", role: "Unity Developer", dates: "Nov 2024 – Apr 2025" },
+  { company: "Skillveri Training Solutions", role: "Unity Developer, VR and MR", dates: "Dec 2023 – Oct 2024" },
+];
+
 const AboutDetails = () => {
   return (
     <section className="py-20 w-full">
@@ -14,10 +22,16 @@ const AboutDetails = () => {
           <h2 className="  text-xl md:text-2xl text-left w-full capitalize">
             Architect of Enchantment
           </h2>
+          <p className="text-accent text-left w-full text-sm md:text-base">
+            Full Stack Developer · AI Voice Agents · Unity XR
+          </p>
           <p className="font-light  text-xs sm:text-sm md:text-base   ">
-          Indie Game Developer | AR/VR Specialist | Aspiring Cloud Solution Architect
-
-          I’m an indie game developer driven by a deep passion for crafting immersive and interactive experiences. With expertise in Unity, Unreal Engine, and C#, I’ve developed a variety of games, including an endless penguin runner for Android and a cozy kitchen game for desktop. My work extends into AR and VR, where I’ve built innovative prototypes like stroke rehab tools, safety simulators, and interactive training apps. Currently, I’m pushing the boundaries of AR by developing interactive 3D models and realistic visual effects. As I grow, I’m also exploring cloud solutions to merge game development with scalable online experiences.
+            I build products end to end, from the first customer conversation to the support after
+            launch. I started in Unity, making VR training simulations for industrial clients, and
+            moved into web and AI products. At Source Prime Technologies I manage four products and
+            a team of 5 developers, including a multilingual AI calling bot that speaks six Indian
+            languages and an HR and payroll platform used by client companies. I still love games
+            and XR, and you&apos;ll find my Unity projects here too.
           </p>
         </ItemLayout>
 
@@ -25,7 +39,7 @@ const AboutDetails = () => {
           className={" col-span-full xs:col-span-6 lg:col-span-4 text-accent"}
         >
           <p className="font-semibold w-full text-left text-2xl sm:text-5xl">
-            10+ <sub className="font-semibold text-base">Projects</sub>
+            20+ <sub className="font-semibold text-base">Projects</sub>
           </p>
         </ItemLayout>
 
@@ -33,9 +47,28 @@ const AboutDetails = () => {
           className={"col-span-full xs:col-span-6 lg:col-span-4 text-accent"}
         >
           <p className="font-semibold w-full text-left text-2xl sm:text-5xl">
-            1+{" "}
+            3+{" "}
             <sub className="font-semibold text-base">years of experience</sub>
           </p>
+        </ItemLayout>
+
+        <ItemLayout className={"col-span-full flex-col items-start"}>
+          <h2 className="text-xl md:text-2xl text-left w-full">Experience</h2>
+          <ul className="w-full space-y-3 text-xs sm:text-sm md:text-base font-light">
+            {experience.map((job) => (
+              <li
+                key={job.company}
+                className="flex flex-col sm:flex-row sm:justify-between gap-1 border-b border-dashed border-muted pb-3 last:border-0 last:pb-0"
+              >
+                <span>
+                  <span className="text-accent font-medium">{job.company}</span>
+                  {" · "}
+                  {job.role}
+                </span>
+                <span className="text-muted whitespace-nowrap">{job.dates}</span>
+              </li>
+            ))}
+          </ul>
         </ItemLayout>
 
         {/* <ItemLayout
@@ -61,8 +94,8 @@ const AboutDetails = () => {
         <ItemLayout className={"col-span-full"}>
           <img
             className="w-full h-auto"
-            src={`https://skillicons.dev/icons?i=unity,unreal,cs,cpp,blender,bootstrap,css,figma,firebase,git,github,html,js,linux,mongodb,mysql,netlify,nextjs,nodejs,npm,react,tailwind,threejs,vercel,vscode`}
-            alt="CodeBucks"
+            src={`https://skillicons.dev/icons?i=ts,js,py,react,nextjs,nodejs,postgres,prisma,supabase,docker,tailwind,vercel,unity,cs,cpp,unreal,blender,threejs,git,github,linux,figma,firebase,mysql`}
+            alt="Skills: TypeScript, JavaScript, Python, React, Next.js, Node.js, PostgreSQL, Prisma, Supabase, Docker, Tailwind, Vercel, Unity, C#, C++, Unreal, Blender, Three.js, Git, GitHub, Linux, Figma, Firebase, MySQL"
             loading="lazy"
           />
         </ItemLayout>

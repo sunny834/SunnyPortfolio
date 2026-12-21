@@ -5,7 +5,10 @@ const item = {
   show: { opacity: 1, y: 0 },
 };
 
-const ProjectLayout = ({ name, description, date, onClick }) => {
+const formatDate = (date) =>
+  new Date(date).toLocaleDateString("en-US", { month: "short", year: "numeric" });
+
+const ProjectLayout = ({ name, description, date, tag, onClick }) => {
   return (
     <motion.div
       variants={item}
@@ -17,8 +20,8 @@ const ProjectLayout = ({ name, description, date, onClick }) => {
         <p className="text-muted hidden sm:inline-block">{description}</p>
       </div>
       <div className="self-end flex-1 mx-2 mb-1 bg-transparent border-b border-dashed border-muted" />
-      <p className="text-muted sm:text-foreground">
-        {new Date(date).toDateString()}
+      <p className="text-muted sm:text-foreground whitespace-nowrap">
+        {tag || (date ? formatDate(date) : "")}
       </p>
     </motion.div>
   );

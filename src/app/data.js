@@ -16,7 +16,116 @@ Websites:
 
 */
 
+// Work projects (company work: descriptions only, no code or client data).
+// `tag` is shown on the right of the list row; `date` is used when there is no tag.
 export const projectsData = [
+  {
+    id: 101,
+    name: "AI Calling Bot",
+    description: "Multilingual AI voice sales bot",
+    tag: "Source Prime · 2026",
+    details: [
+      "Calls leads in English, Hindi, Tamil, Telugu, Marathi and Bengali, qualifies them and books demos.",
+      "Real-time pipeline: cloud telephony → Pipecat → Deepgram speech-to-text → LLM → ElevenLabs text-to-speech.",
+      "Self-hosted voice engine cut call cost from ₹6–8 to about ₹3.5 per minute.",
+      "Writes transcripts, AI summaries and call outcomes back to the CRM.",
+    ],
+    tech: ["Python", "Pipecat", "Deepgram", "Claude", "ElevenLabs", "Next.js"],
+  },
+  {
+    id: 102,
+    name: "AI CRM",
+    description: "Multi-tenant CRM for SMB sales teams",
+    tag: "Source Prime · 2026",
+    details: [
+      "TypeScript monorepo with a Next.js web app and a React Native mobile app.",
+      "Stripe and Razorpay billing, TOTP two-factor login.",
+      "Provider-agnostic LLM layer (Anthropic, Gemini, Groq, OpenAI) with automatic fallback.",
+    ],
+    tech: ["Next.js", "React Native", "PostgreSQL", "Prisma", "Stripe", "Razorpay"],
+  },
+  {
+    id: 103,
+    name: "Daymark",
+    description: "HR, attendance and payroll SaaS",
+    tag: "Source Prime · 2026",
+    details: [
+      "Used in production by multiple client companies, on web and Android.",
+      "Tenant isolation with PostgreSQL row-level security on 36 tables.",
+      "Attendance-linked payroll engine with overtime, loss-of-pay rules and PDF payslips.",
+      "Full security audit with every finding fixed; self-hosted with Docker.",
+    ],
+    tech: ["Next.js", "Node.js", "PostgreSQL", "React Native", "Docker", "WebSockets"],
+  },
+  {
+    id: 104,
+    name: "B2B Commerce",
+    description: "Wholesale storefront and admin",
+    tag: "Source Prime · 2026",
+    details: [
+      "Company accounts, tiered bulk pricing, discounts and orders.",
+      "Admin analytics dashboard; deployed on Vercel.",
+    ],
+    tech: ["Next.js", "Prisma", "PostgreSQL", "Vercel"],
+  },
+  {
+    id: 105,
+    name: "Industrial VR Training",
+    description: "4+ VR training systems for industry",
+    tag: "Arya XR · 2026",
+    details: [
+      "Led 0→1 development of industrial VR training systems.",
+      "State-machine motor behavior and fault injection for equipment-failure training.",
+      "Physics-driven snap-fit assembly with structural validation, at 72+ FPS on standalone headsets.",
+    ],
+    tech: ["Unity", "C#", "XR Interaction Toolkit"],
+  },
+  {
+    id: 106,
+    name: "Mining & Maintenance VR",
+    description: "Mining and Royal Enfield training",
+    tag: "InfiVR · 2025",
+    details: [
+      "Solo-developed a 45-minute mining training simulation with structured task progression.",
+      "Step-driven maintenance workflows for the Royal Enfield training module.",
+      "VR and web safety simulations built on shared interaction logic.",
+    ],
+    tech: ["Unity", "C#", "XR Interaction Toolkit"],
+  },
+  {
+    id: 107,
+    name: "Work at Height (VR)",
+    description: "Scaffolding safety training",
+    tag: "VR project",
+    details: [
+      "Erection and dismantling modes.",
+      "State-driven safety and PPE validation that blocks incorrect steps in real time.",
+    ],
+    tech: ["Unity", "C#", "XR Interaction Toolkit"],
+  },
+  {
+    id: 108,
+    name: "Stroke Rehabilitation (VR)",
+    description: "Hand-tracked rehab exercises",
+    tag: "VR project",
+    details: [
+      "Gesture-based hand tracking with real-time visual and audio feedback.",
+      "Configurable difficulty across exercise workflows.",
+    ],
+    tech: ["Unity", "C#", "XR Interaction Toolkit"],
+  },
+  {
+    id: 109,
+    name: "VR & MR Training Sims",
+    description: "7 training simulations",
+    tag: "Skillveri · 2024",
+    details: [
+      "Delivered 7 VR training simulations, integrating the Meta Scene API and MRUK.",
+      "Rope physics, bolt-precision tool interactions and multiplayer features.",
+      "Improved simulation performance by 15% through profiling.",
+    ],
+    tech: ["Unity", "C#", "Meta XR SDK", "MRUK"],
+  },
   {
     id: 1,
     name: "Burger King",
@@ -48,9 +157,9 @@ export const projectsData = [
   {
     id: 4,
     name: "Tic tac toe",
-    description: "Multiplayer tic tac toe",
+    description: "Tic tac toe in Unity",
     date: "2022-05-30",
-    demoLink: "https://healthbeat.example.com",
+    demoLink: "https://github.com/sunny834/Tic-Tac-Toe",
   },
   {
     id: 5,
@@ -121,7 +230,7 @@ export const BtnList = [
   // },
   {
     label: "Resume",
-    link: "/Sunny resume.pdf",
+    link: "/Sunny_Kumar_Resume.pdf",
     icon: "resume",
     newTab: true,
   },
