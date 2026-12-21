@@ -60,16 +60,17 @@ const ProjectModal = ({ project, onClose }) => {
             <img src={project.media} alt={project.name} className="w-full mt-4 rounded" />
           ))}
 
-        {project.demoLink ? (
+        {project.demoLink && (
           <a
             href={project.demoLink}
             target="_blank"
             rel="noopener noreferrer"
             className="mt-4 inline-block text-accent hover:underline"
           >
-            Visit Project
+            {project.linkLabel || "Visit Project"} ↗
           </a>
-        ) : (
+        )}
+        {(!project.demoLink || project.privateCode) && (
           <p className="mt-4 text-xs text-muted">
             Company project: code is private. Happy to walk through the design in an interview.
           </p>

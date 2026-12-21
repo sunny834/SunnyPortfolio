@@ -21,8 +21,8 @@ Websites:
 export const projectsData = [
   {
     id: 101,
-    name: "AI Calling Bot",
-    description: "Multilingual AI voice sales bot",
+    name: "Sutra AI Calling Bot",
+    description: "AI sales calls in six Indian languages",
     tag: "Source Prime · 2026",
     details: [
       "Calls leads in English, Hindi, Tamil, Telugu, Marathi and Bengali, qualifies them and books demos.",
@@ -31,10 +31,13 @@ export const projectsData = [
       "Writes transcripts, AI summaries and call outcomes back to the CRM.",
     ],
     tech: ["Python", "Pipecat", "Deepgram", "Claude", "ElevenLabs", "Next.js"],
+    demoLink: "https://app.withsutra.com",
+    linkLabel: "Visit Sutra",
+    privateCode: true,
   },
   {
     id: 102,
-    name: "AI CRM",
+    name: "Sutra AI CRM",
     description: "Multi-tenant CRM for SMB sales teams",
     tag: "Source Prime · 2026",
     details: [
@@ -43,6 +46,9 @@ export const projectsData = [
       "Provider-agnostic LLM layer (Anthropic, Gemini, Groq, OpenAI) with automatic fallback.",
     ],
     tech: ["Next.js", "React Native", "PostgreSQL", "Prisma", "Stripe", "Razorpay"],
+    demoLink: "https://app.withsutra.com",
+    linkLabel: "Visit Sutra",
+    privateCode: true,
   },
   {
     id: 103,
@@ -56,6 +62,9 @@ export const projectsData = [
       "Full security audit with every finding fixed; self-hosted with Docker.",
     ],
     tech: ["Next.js", "Node.js", "PostgreSQL", "React Native", "Docker", "WebSockets"],
+    demoLink: "https://daymark.source-prime.com",
+    linkLabel: "Visit Daymark",
+    privateCode: true,
   },
   {
     id: 104,
